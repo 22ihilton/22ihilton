@@ -15,10 +15,10 @@ I like the defensive side: watching alerts, figuring out what's real, and writin
 
 ### Tools I've used hands-on
 
-**Blue team:** Wazuh (SIEM) · DFIR-IRIS · ANY.RUN
-**Offensive testing:** Nmap · Metasploit · Responder · John the Ripper · Social-Engineer Toolkit
-**Systems:** Windows Server · Active Directory · Group Policy · Ubuntu / Ubuntu Server · Kali Linux · virtualization
-**Code:** Python · C++
+- **Blue team:** Wazuh (SIEM) · DFIR-IRIS · ANY.RUN
+- **Offensive testing:** Nmap · Metasploit · Responder · John the Ripper · Social-Engineer Toolkit
+- **Systems:** Windows Server · Active Directory · Group Policy · Ubuntu / Ubuntu Server · Kali Linux · virtualization
+- **Code:** Python · C++
 
 ### Currently
 
